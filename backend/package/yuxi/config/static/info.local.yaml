@@ -1,0 +1,49 @@
+# 单位信息配置文件
+# 用于配置网站的基本信息、品牌信息等
+
+# 组织信息
+organization:
+  name: "歌华有线"           # 完整组织名称
+  logo: "/gh-logo.png"       # Logo文件路径（放在 web/public 目录下）
+  avatar: "/cloudgraphinsight.png"      # 头像文件路径（放在 web/public 目录下）
+  login_bg: "/cloudgraphinsight-bg.png"  # 登录背景图片路径（放在 web/public 目录下）
+
+# 项目信息
+branding:
+  name: "云图感知"
+  title: "IP感知综合智能运维平台"     # 系统标题
+  subtitle: "融合知识库、知识图谱与Skills编排的智能运维助手"          # 副标题（subtitles 为空时使用）
+  subtitles:
+    - "融合知识库、知识图谱与Skills编排的智能运维助手"
+    - "统一编排告警分析、知识检索、故障定位与处置流程"
+    - "让运维知识可沉淀，让处置经验可复用"
+    - "辅助值班人员快速理解问题、定位原因、生成处理建议"
+    - "面向企业运维场景持续进化的智能体工作台"
+
+features:
+  - label: "知识沉淀"
+    value: "统一"
+    description: "集中管理运维文档、处置手册与故障案例"
+    icon: "stars"
+  - label: "故障定位"
+    value: "智能"
+    description: "结合知识检索与图谱关系辅助定位问题原因"
+    icon: "issues"
+  - label: "流程编排"
+    value: "可控"
+    description: "按运维流程组织工具调用、审批与执行记录"
+    icon: "commits"
+  - label: "安全可管"
+    value: "可审计"
+    description: "保留操作记录与运行轨迹，支撑运维复盘"
+    icon: "license"
+
+actions: []
+
+
+
+# 页脚信息
+footer:
+  copyright: "© 歌华运维智能体 2026 v1.0"
+  user_agreement_url: "/protocols/user-agreement.template.html"
+  privacy_policy_url: "/protocols/privacy-policy.template.html"
